@@ -1,0 +1,175 @@
+2025-11-08 20:41:09,121 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 20:41:09,122 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 20:41:09,159 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 20:41:09,159 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 20:41:45,198 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 20:41:45,198 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 20:41:45,198 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 20:41:45,198 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 20:41:45,244 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 20:41:45,244 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 20:41:45,244 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 20:42:03,890 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 20:42:03,890 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 20:42:03,906 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 20:42:03,906 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 20:42:03,926 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 20:42:03,930 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 20:42:03,930 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 22:54:36,862 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 22:54:36,862 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 22:54:36,862 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 22:54:36,872 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 22:54:36,921 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 22:54:36,924 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 22:54:36,924 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 22:54:45,016 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 22:54:45,016 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 22:54:45,020 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 22:54:45,020 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:05:17,894 - [WARNING] - huggingface_hub.file_download - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-08 23:09:23,615 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:09:23,617 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:09:26,450 - [WARNING] - huggingface_hub.file_download - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-08 23:09:44,089 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:09:44,089 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:11:49,022 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:11:49,022 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:11:52,328 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:11:52,328 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:11:52,364 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:11:52,364 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:11:52,364 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:15:22,759 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:15:22,759 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:15:25,965 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:15:25,965 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:15:26,002 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:15:26,004 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:15:26,004 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:15:47,861 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:15:47,861 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:15:52,678 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:15:52,678 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:15:52,704 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:15:52,709 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:15:52,709 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:18:49,592 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:18:49,592 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:18:52,753 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:18:52,753 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:19:39,291 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:19:39,291 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:19:42,912 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:19:42,912 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:19:42,943 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:19:42,943 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:19:42,943 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:26:10,809 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:26:10,809 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:26:14,745 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:26:14,745 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:26:14,797 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:26:14,797 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:26:14,797 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:26:37,637 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:26:37,637 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:26:45,119 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:26:45,121 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:26:45,145 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:26:45,145 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:26:45,145 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:27:29,972 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:27:29,972 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:27:33,188 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:27:33,190 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:27:33,228 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:27:33,229 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:27:33,229 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:27:54,026 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:27:54,026 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:28:02,225 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:28:02,225 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:28:02,254 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:28:02,255 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:28:02,255 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:28:39,939 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:28:39,939 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:28:43,270 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:28:43,276 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:28:43,305 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:28:43,305 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:28:43,307 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-08 23:40:59,060 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-08 23:40:59,061 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-08 23:41:02,320 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-08 23:41:02,320 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-08 23:41:02,348 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-08 23:41:02,348 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-08 23:41:02,348 - [INFO] - apscheduler.scheduler - Scheduler started
+2025-11-09 00:07:51,346 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-09 00:07:51,346 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-09 00:07:55,369 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-09 00:07:55,369 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-09 00:11:59,748 - [INFO] - arxiv_digest -  Loaded local summarization model: facebook/bart-large-cnn
+2025-11-09 00:12:02,376 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-09 00:12:02,376 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-09 00:12:06,434 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-09 00:12:06,445 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-09 00:12:51,046 - [INFO] - arxiv_digest - [OK] Loaded local summarization model: facebook/bart-large-cnn
+2025-11-09 00:12:53,413 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-09 00:12:53,413 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-09 00:12:57,062 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-09 00:12:57,062 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-09 00:17:05,989 - [INFO] - arxiv_digest - [OK] Loaded local summarization model: facebook/bart-large-cnn
+2025-11-09 00:17:08,440 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-09 00:17:08,440 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-09 00:17:12,735 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-09 00:17:12,735 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-09 00:18:04,661 - [INFO] - arxiv_digest - [OK] Loaded local summarization model: facebook/bart-large-cnn
+2025-11-09 00:18:06,877 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-09 00:18:06,877 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-09 00:18:10,821 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-09 00:18:10,821 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-09 00:19:38,665 - [INFO] - arxiv_digest - [OK] Loaded local summarization model: facebook/bart-large-cnn
+2025-11-09 00:19:40,852 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-09 00:19:40,852 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-09 00:19:44,877 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-09 00:19:44,877 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-09 10:58:51,362 - [INFO] - arxiv_digest - [OK] Loaded local summarization model: facebook/bart-large-cnn
+2025-11-09 10:58:53,502 - [INFO] - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-09 10:58:53,502 - [INFO] - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-09 10:58:57,458 - [INFO] - arxiv_digest - Fetching papers from arXiv...
+2025-11-09 10:58:57,458 - [ERROR] - arxiv_digest - Summarization failed
+NoneType: None
+2025-11-09 10:58:57,512 - [INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-09 10:58:57,512 - [INFO] - apscheduler.scheduler - Added job "start_scheduler.<locals>.<lambda>" to job store "default"
+2025-11-09 10:58:57,512 - [INFO] - apscheduler.scheduler - Scheduler started
