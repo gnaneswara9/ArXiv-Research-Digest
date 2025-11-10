@@ -8,20 +8,21 @@ def store_paper(db: Session, paper_data: dict, summary: str, keywords: list):
     """Store a paper in the database if not already present."""
     paper_id = paper_data["paper_id"]
 
-    # Check for duplicate paper
     existing = db.query(Paper).filter(Paper.paper_id == paper_id).first()
     if existing:
-        return existing  # Skip already stored paper
+        return existing
 
     new_paper = Paper(
         paper_id=paper_id,
         title=paper_data["title"],
-        authors=paper_data["authors"],
+        # Convert list of authors to a single string
+        authors=", ".join(paper_data.get("authors", [])) if isinstance(paper_data.get("authors"), list) else str(paper_data.get("authors")),
         summary=paper_data["summary"],
         published=datetime.fromisoformat(paper_data["published"].split("T")[0]),
         link=paper_data["link"],
         ai_summary=summary,
-        keywords=keywords
+        # Convert keywords list to string
+        keywords=", ".join(keywords) if isinstance(keywords, list) else str(keywords)
     )
 
     db.add(new_paper)
@@ -32,6 +33,7 @@ def store_paper(db: Session, paper_data: dict, summary: str, keywords: list):
     except IntegrityError:
         db.rollback()
         return None
+
 
 
 def get_papers_by_date(db: Session, start_date: str, end_date: str):

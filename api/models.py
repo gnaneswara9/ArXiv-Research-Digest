@@ -1,5 +1,4 @@
-# api/models.py
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, field_validator
 from typing import List, Optional
 from datetime import datetime
 
@@ -12,10 +11,23 @@ class PaperBase(BaseModel):
     published: datetime
     link: str
 
+
 class PaperOut(PaperBase):
     ai_summary: Optional[str] = None
     keywords: Optional[List[str]] = None
-    model_config = ConfigDict(from_attributes=True) # allows reading from SQLAlchemy objects
+
+    # Enable ORM object parsing
+    model_config = ConfigDict(from_attributes=True)
+
+    # ✅ Always convert strings → lists before serialization
+    @field_validator("authors", "keywords", mode="before")
+    @classmethod
+    def split_string_fields(cls, v):
+        if isinstance(v, str):
+            # Convert "a, b, c" → ["a", "b", "c"]
+            return [x.strip() for x in v.split(",") if x.strip()]
+        return v
+
 
 class DigestResponse(BaseModel):
     category: str
